@@ -117,6 +117,7 @@
 - [VidEgoThink](https://adacheng.github.io/VidEgoThink/) —（2024）。第一人称视频理解评测；约 400 个视频问答样本。[[论文]](https://arxiv.org/abs/2410.11623)
 - [EgoVideo](https://arxiv.org/abs/2406.18070) — 上海人工智能实验室 / OpenGVLab（2024）。在大型预训练数据上训练的第一人称视频基础模型。[[代码]](https://github.com/OpenGVLab/EgoVideo)
 - [EgoTempo](https://arxiv.org/abs/2503.13646) — Google Research 等（CVPR 2025）。评测多模态大模型在第一人称视频中的时序理解。[[代码]](https://github.com/google-research-datasets/egotempo)
+- [GameplayQA](https://hats-ict.github.io/gameplayqa/) — 南加州大学（ACL 2026）。第一人称游戏视频问答基准；约 2,400 道多选题，取自 9 款商业 3D 游戏，含多名玩家同步视角，评测多模态大模型的时序理解、跨视频定位与角色归因。[[论文]](https://arxiv.org/abs/2603.24329) [[代码]](https://github.com/HATS-ICT/GameplayQA) [[数据]](https://huggingface.co/datasets/wangyz1999/GameplayQA)
 - [EgoLife](https://egolife-ai.github.io/blog/) — 南洋理工大学（CVPR 2025）。超长（周级）AI 生活助手数据集；6 名参与者、300 小时，含 EgoLifeQA 基准。[[论文]](https://arxiv.org/abs/2503.03803) [[代码]](https://github.com/EvolvingLMMs-Lab/EgoLife)
 - [EgoThinker / EgoRe-5M](https://arxiv.org/abs/2510.23569) —（NeurIPS 2025）。第一人称推理数据集，500 万因果 CoT 问答样本 + 手物标注。
 - [EgoCVR](https://arxiv.org/abs/2407.16658) —（ECCV 2024）。第一人称细粒度组合式视频检索基准。
